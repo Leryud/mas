@@ -1,0 +1,2 @@
+frontend:build:cd /Users/leo/dev/mas/frontend && npm run build
+frontend:tsc:cd /Users/leo/dev/mas/frontend && npx tsc --noEmit
